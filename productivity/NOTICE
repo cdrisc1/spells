@@ -1,11 +1,43 @@
-The files in this folder (grill-me, grilling) are copied unchanged from
-https://github.com/mattpocock/skills/tree/main/skills/productivity
-(upstream commit 6227b3e6ec195c38463dce2f11b1ad15a4c7d383, copied 2026-12-16)
-and are used under the MIT License below.
+Third-party skills in this folder. Each block names the files it covers.
+
+== grill-me, grilling ==
+Copied unchanged from https://github.com/mattpocock/skills/tree/main/skills/productivity
+(upstream commit 6227b3e6ec195c38463dce2f11b1ad15a4c7d383, copied 2026-12-16),
+used under the MIT License:
 
 MIT License
 
 Copyright (c) 2026 Matt Pocock
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+== socratic-tutor ==
+Based on https://github.com/janestreet/agent_skills/tree/master/socratic-tutor
+(upstream commit 45a7e47ad18b692e0df94df5619bc38b482f3d51), modified by Connor Driscoll
+(fork https://github.com/cdrisc1/socratic_tutor, commit d784ced1b27a8145f7e63774c8bb589d8a9a6234, copied 2026-12-21).
+Changes: SKILL.md adds worked examples, spaced and mixed practice, per-answer feedback,
+intake questions, learner commands, visible progress, and a strict one-question rule.
+Used under the MIT License:
+
+The MIT License
+
+Copyright (c) 2026 Jane Street Group, LLC <opensource-contacts@janestreet.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
